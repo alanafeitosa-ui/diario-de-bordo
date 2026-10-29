@@ -7,6 +7,7 @@
   - [Exemplo — Formação de equipe](blog/2027-03-10-formacao-de-equipe-exemplo.md)
   - [Diario 1](blog/2026-09-23-diario1.md)
   - [Diario 2](blog/2026-10-07-diario2.md)
+  - [Diario 3](blog/2026-10-28-diario3.md)
 
 <!--
 Toda vez que você criar uma entrada nova em blog/ (5x no semestre, uma por
