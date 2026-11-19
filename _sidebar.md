@@ -8,6 +8,7 @@
   - [Diario 1](blog/2026-09-23-diario1.md)
   - [Diario 2](blog/2026-10-07-diario2.md)
   - [Diario 3](blog/2026-10-28-diario3.md)
+  - [Diario 4](blog/2026-11-18-diario4.md)
 
 <!--
 Toda vez que você criar uma entrada nova em blog/ (5x no semestre, uma por
